@@ -49,4 +49,8 @@ The description box suggests descriptions already used for other players. Matchi
 **By description** groups those photos side by side, best score first, to pick each description's best photo.
 **Leaderboard** has the totals and a CSV export.
 
+## Notes after 2026-12-10 Party Use
+This worked fairly well. Need to rethink scoring - most photos has overwhelming advantage as the bonus plus individual photo points effectively benefits the high photo count player's photos twice. Also, group consensus may be reluctant to give low scores. 
+Suggest maybe engage an AI function to initially rate photos, possibly even before description is added, using things like composition, "uniqueness" of image, et. al. Scrap the bonus for photo count.
+
 HEIC photos display in Chrome/Edge on Windows and in Safari on iPhone/iPad. Some other browsers can't show them; the tile says so.
